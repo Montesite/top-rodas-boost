@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://toprodas.com/sitemap.xml
+Sitemap: https://toprodaseacessorios.com.br/sitemap.xml
